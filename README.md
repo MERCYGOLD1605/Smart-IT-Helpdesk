@@ -96,7 +96,14 @@ This project demonstrates practical skills in:
 - Business Reporting
 - Problem Solving
 
----
+
+## Future Improvements
+
+- Email notifications
+- Intelligent SLA recommendations
+- Ticket trend analysis
+- Dashboard automation
+
 
 ## Author
 
